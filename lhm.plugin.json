@@ -6,7 +6,7 @@
   "authorUrl": "https://github.com/telesherpa",
   "category": "productivity",
   "cloudEndpoint": "https://mcp.telesherpa.com/mcp",
-  "description": "Ontology platform for business processes: the customer's own AI agent builds the application itself — object types, forms, rules and functions — and then works on it together with the team. MCP native, fail-closed rights per scope, every action in the audit log. Used for orders and assignments, maintenance and inspection deadlines, inventory, shift planning, funding programmes, deal flow, venue and vehicle rental, conservation case files — field service and facility management are two of these cases, not the frame.",
+  "description": "Ontology platform for business processes: the customer's own AI agent builds the application itself — object types, forms, rules and functions — and then works on it together with the team. MCP native, fail-closed rights per scope, every action in the audit log. Used for orders and assignments, field service dispatch, maintenance and inspection deadlines, inventory, shift planning, funding programmes, deal flow, venue and vehicle rental, facility management, conservation case files.",
   "homepage": "https://www.telesherpa.com",
   "icon": "https://www.telesherpa.com/apple-touch-icon.png",
   "tags": [

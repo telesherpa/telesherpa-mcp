@@ -2,7 +2,7 @@
   {
     "locale": "de-DE",
     "name": "Telesherpa Ontologie-Plattform",
-    "description": "Ontologie-Plattform für Geschäftsprozesse: der KI-Agent des Kunden richtet die Fachanwendung selbst ein — Objekttypen, Formulare, Regeln und Funktionen — und arbeitet danach gemeinsam mit dem Team darauf. MCP-nativ, Rechte je Scope fail-closed, jede Aktion im Protokoll. Genutzt für Aufträge und Einsätze, Wartung und Prüffristen, Lager und Bestand, Dienstplanung, Förderprogramme, Deal Flow, Saal- und Fahrzeugvermietung, Restaurierungs-Fallakten — Außendienst und Facility Management sind zwei dieser Fälle, nicht der Rahmen.",
+    "description": "Ontologie-Plattform für Geschäftsprozesse: der KI-Agent des Kunden richtet die Fachanwendung selbst ein — Objekttypen, Formulare, Regeln und Funktionen — und arbeitet danach gemeinsam mit dem Team darauf. MCP-nativ, Rechte je Scope fail-closed, jede Aktion im Protokoll. Genutzt für Aufträge und Einsätze, Außendienst-Steuerung, Wartung und Prüffristen, Lager und Bestand, Dienstplanung, Förderprogramme, Deal Flow, Saal- und Fahrzeugvermietung, Gebäudebetrieb, Restaurierungs-Fallakten.",
     "tags": [
       "ontology",
       "knowledge-graph",
@@ -27,7 +27,7 @@
   {
     "locale": "fr-FR",
     "name": "Plateforme ontologique Telesherpa",
-    "description": "Plateforme ontologique pour les processus métier : l'agent IA du client construit lui-même l'application — types d'objets, formulaires, règles et fonctions — puis travaille dessus avec l'équipe. MCP natif, droits fail-closed par scope, chaque action consignée. Utilisée pour les ordres et interventions, la maintenance et les échéances de contrôle, les stocks, la planification des équipes, les programmes de subvention, le deal flow, la location de salles et de véhicules, les dossiers de restauration — le service terrain et la gestion immobilière sont deux de ces cas, pas le cadre.",
+    "description": "Plateforme ontologique pour les processus métier : l'agent IA du client construit lui-même l'application — types d'objets, formulaires, règles et fonctions — puis travaille dessus avec l'équipe. MCP natif, droits fail-closed par scope, chaque action consignée. Utilisée pour les ordres et interventions, la gestion des interventions terrain, la maintenance et les échéances de contrôle, les stocks, la planification des équipes, les programmes de subvention, le deal flow, la location de salles et de véhicules, la gestion immobilière, les dossiers de restauration.",
     "tags": [
       "ontology",
       "knowledge-graph",
@@ -52,7 +52,7 @@
   {
     "locale": "it-IT",
     "name": "Piattaforma ontologica Telesherpa",
-    "description": "Piattaforma ontologica per i processi aziendali: l'agente IA del cliente costruisce da sé l'applicazione — tipi di oggetto, moduli, regole e funzioni — e poi ci lavora insieme al team. MCP nativo, diritti fail-closed per scope, ogni azione nel registro. Usata per ordini e interventi, manutenzione e scadenze di controllo, magazzino, pianificazione turni, programmi di finanziamento, deal flow, affitto di sale e veicoli, fascicoli di restauro — servizio sul campo e gestione immobiliare sono due di questi casi, non il quadro.",
+    "description": "Piattaforma ontologica per i processi aziendali: l'agente IA del cliente costruisce da sé l'applicazione — tipi di oggetto, moduli, regole e funzioni — e poi ci lavora insieme al team. MCP nativo, diritti fail-closed per scope, ogni azione nel registro. Usata per ordini e interventi, la gestione degli interventi sul campo, manutenzione e scadenze di controllo, magazzino, pianificazione turni, programmi di finanziamento, deal flow, affitto di sale e veicoli, gestione immobiliare, fascicoli di restauro.",
     "tags": [
       "ontology",
       "knowledge-graph",
