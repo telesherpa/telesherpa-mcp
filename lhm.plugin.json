@@ -1,21 +1,32 @@
 {
   "identifier": "telesherpa-telesherpa-mcp",
   "name": "Telesherpa Ontology Platform",
-  "version": "2.3.0",
+  "version": "2.3.9",
   "author": "Telesherpa GmbH",
   "authorUrl": "https://github.com/telesherpa",
   "category": "productivity",
   "cloudEndpoint": "https://mcp.telesherpa.com/mcp",
-  "description": "Ontology platform for facility management (CAFM/IWMS) and field service. Object types, relations, forms, rules and functions model business processes and are operable by AI agents. Remote MCP server with OAuth 2.1 and dynamic client registration.",
+  "description": "Ontology platform for business processes: the customer's own AI agent builds the application itself — object types, forms, rules and functions — and then works on it together with the team. MCP native, fail-closed rights per scope, every action in the audit log. Used for orders and assignments, maintenance and inspection deadlines, inventory, shift planning, funding programmes, deal flow, venue and vehicle rental, conservation case files — field service and facility management are two of these cases, not the frame.",
   "homepage": "https://www.telesherpa.com",
   "icon": "https://www.telesherpa.com/apple-touch-icon.png",
   "tags": [
-    "facility-management",
-    "cafm",
-    "field-service",
     "ontology",
+    "knowledge-graph",
+    "mcp",
+    "ai-agents",
+    "business-process",
+    "no-code",
     "erp",
     "crm",
-    "remote"
+    "field-service",
+    "facility-management",
+    "cafm",
+    "maintenance",
+    "inventory",
+    "scheduling",
+    "grants",
+    "deal-flow",
+    "rental",
+    "documentation"
   ]
 }

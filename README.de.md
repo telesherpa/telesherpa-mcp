@@ -2,10 +2,12 @@
 
 > Deutsche Fassung. English version: [README.md](README.md).
 
-**Telesherpa ist eine Ontologie-Plattform (Knowledge-Graph-Plattform) für Facility Management
-(CAFM/IWMS, Gebäudemanagement, Corporate Real Estate Management) und Field Service.** Sie ist
-zugleich als leichtgewichtiges, No-Code-ERP/CRM nutzbar: Objekttypen, Formulare, Regeln (Trigger)
-und Functions bilden Geschäftsprozesse ab, ohne Code zu schreiben.
+**Telesherpa ist eine Ontologie-Plattform (Knowledge Graph) für Geschäftsprozesse.** Der KI-Agent
+des Kunden richtet die Fachanwendung selbst ein — Objekttypen, Formulare, Regeln, Funktionen — und
+arbeitet danach gemeinsam mit dem Team darauf: Aufträge und Einsätze, Wartung und Prüffristen, Lager
+und Bestand, Dienstplanung, Förderprogramme, Deal Flow, Saal- und Fahrzeugvermietung,
+Restaurierungs-Fallakten. Außendienst und Facility Management sind zwei dieser Fälle, nicht der
+Rahmen. No-Code, MCP-nativ, Rechte je Scope fail-closed, jede Aktion im Protokoll.
 
 **MCP-Endpoint:** `https://mcp.telesherpa.com/mcp` (Streamable HTTP, OAuth 2.1)
 **Website:** https://www.telesherpa.com

@@ -1,9 +1,11 @@
 # Telesherpa Ontology Platform — MCP Server
 
-**Telesherpa is an ontology platform (knowledge-graph platform) for facility management
-(CAFM/IWMS, building management, corporate real estate) and field service.** It doubles as a
-lightweight, no-code ERP/CRM: object types, forms, rules (triggers) and functions model business
-processes without writing code.
+**Telesherpa is an ontology platform (knowledge graph) for business processes.** The customer's
+own AI agent builds the application itself — object types, forms, rules, functions — and then works
+on it together with the team: orders and assignments, maintenance and inspection deadlines, stock,
+shift planning, funding programmes, deal flow, room and vehicle rental, conservation case files.
+Field service and facility management are two of these cases, not the frame. No-code, MCP native,
+fail-closed rights per scope, every action in the audit log.
 
 **MCP endpoint:** `https://mcp.telesherpa.com/mcp` (Streamable HTTP, OAuth 2.1)
 **Website:** https://www.telesherpa.com

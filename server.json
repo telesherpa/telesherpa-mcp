@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.telesherpa/ontology-platform",
   "title": "Telesherpa Ontology Platform",
-  "description": "Ontology platform for field service: AI agents observe, connect and act on business objects.",
-  "version": "2.3.8",
+  "description": "Ontology platform for AI agents: build business applications over MCP — objects, rules, approvals.",
+  "version": "2.3.9",
   "websiteUrl": "https://www.telesherpa.com",
   "repository": {
     "url": "https://github.com/telesherpa/telesherpa-mcp",
@@ -27,7 +27,7 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "com.telesherpa/skill": "https://github.com/telesherpa/skill-telesherpa-com",
-      "com.telesherpa/skillVersion": "1.11.5",
+      "com.telesherpa/skillVersion": "1.12.1",
       "com.telesherpa/auth": "OAuth2 bearer + session role; self-registration without a browser",
       "com.telesherpa/languages": [
         "de_DE",
@@ -38,7 +38,8 @@
       "com.telesherpa/healthCheck": "https://mcp.telesherpa.com/health",
       "com.telesherpa/dynamicClientRegistration": "RFC 7591 enabled",
       "com.telesherpa/toolDescriptions": "Every tool carries a description and MCP annotations (readOnly/destructive/idempotent/openWorld)",
-      "com.telesherpa/toolVisibility": "role-based: six tools work without a token (register, activate, login, refresh_access_token, auth_status, onto_credit_pricing); catalogue and current counts are published by the server itself (tools/list, /health)"
+      "com.telesherpa/toolVisibility": "role-based: seven tools work without a token (register, activate, login, refresh_access_token, auth_status, onto_credit_pricing); catalogue and current counts are published by the server itself (tools/list, /health)",
+      "com.telesherpa/toolCount": 221
     }
   }
 }
